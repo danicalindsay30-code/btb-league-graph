@@ -1,0 +1,680 @@
+id,web_name,team,now_cost,status,chance_of_playing_next_round,snapshot
+1,Raya,Arsenal,62,a,100.0,2026-12-12
+2,Arrizabalaga,Arsenal,49,a,,2026-12-12
+3,Meslier,Arsenal,49,a,,2026-12-12
+4,Gabriel,Arsenal,82,a,,2026-12-12
+5,J.Timber,Arsenal,65,a,100.0,2026-12-12
+6,Saliba,Arsenal,59,a,100.0,2026-12-12
+7,Lewis-Skelly,Arsenal,52,a,,2026-12-12
+8,Calafiori,Arsenal,56,a,100.0,2026-12-12
+9,Hincapie,Arsenal,52,a,100.0,2026-12-12
+10,White,Arsenal,52,a,100.0,2026-12-12
+11,Mosquera,Arsenal,50,a,100.0,2026-12-12
+12,Saka,Arsenal,94,i,0.0,2026-12-12
+13,Rice,Arsenal,74,a,100.0,2026-12-12
+14,Eze,Arsenal,62,a,,2026-12-12
+15,Ødegaard,Arsenal,66,a,,2026-12-12
+16,Madueke,Arsenal,62,a,100.0,2026-12-12
+17,Merino,Arsenal,56,a,,2026-12-12
+18,Martinelli,Arsenal,63,u,0.0,2026-12-12
+19,Zubimendi,Arsenal,52,d,75.0,2026-12-12
+20,Dowman,Arsenal,52,a,100.0,2026-12-12
+22,Nwaneri,Arsenal,54,u,0.0,2026-12-12
+23,Fábio Vieira,Arsenal,55,u,0.0,2026-12-12
+24,Nelson,Arsenal,55,u,0.0,2026-12-12
+25,Gyökeres,Arsenal,69,a,,2026-12-12
+26,Havertz,Arsenal,74,a,100.0,2026-12-12
+27,G.Jesus,Arsenal,59,u,0.0,2026-12-12
+31,Konsa,Arsenal,47,a,100.0,2026-12-12
+452,Bruno G.,Arsenal,67,a,100.0,2026-12-12
+557,Tzolis,Arsenal,60,a,100.0,2026-12-12
+29,M.Bizot,Aston Villa,45,a,100.0,2026-12-12
+30,Digne,Aston Villa,45,u,0.0,2026-12-12
+32,Cash,Aston Villa,43,a,100.0,2026-12-12
+33,Mings,Aston Villa,44,a,100.0,2026-12-12
+34,Pau,Aston Villa,44,a,100.0,2026-12-12
+35,Bogarde,Aston Villa,48,a,,2026-12-12
+36,Maatsen,Aston Villa,44,a,100.0,2026-12-12
+37,Lindelöf,Aston Villa,45,a,100.0,2026-12-12
+38,A.García,Aston Villa,40,u,0.0,2026-12-12
+39,Nedeljkovic,Aston Villa,40,u,0.0,2026-12-12
+41,Buendía,Aston Villa,57,a,,2026-12-12
+44,Bailey,Aston Villa,54,u,0.0,2026-12-12
+45,McGinn,Aston Villa,54,a,,2026-12-12
+46,Barkley,Aston Villa,48,a,100.0,2026-12-12
+47,Kamara,Aston Villa,50,a,100.0,2026-12-12
+48,Onana,Aston Villa,49,i,0.0,2026-12-12
+49,Iling Jr,Aston Villa,50,u,0.0,2026-12-12
+50,Burrowes,Aston Villa,43,a,,2026-12-12
+51,George Hemmings,Aston Villa,42,a,100.0,2026-12-12
+52,Alysson,Aston Villa,50,a,100.0,2026-12-12
+53,Manzambi,Aston Villa,63,a,100.0,2026-12-12
+54,Gomes,Aston Villa,55,a,100.0,2026-12-12
+55,Watkins,Aston Villa,78,u,0.0,2026-12-12
+56,Abraham,Aston Villa,55,a,100.0,2026-12-12
+160,Garnacho,Aston Villa,56,a,,2026-12-12
+166,N.Jackson,Aston Villa,71,a,,2026-12-12
+582,Madjo,Aston Villa,53,a,100.0,2026-12-12
+596,Ruggeri,Aston Villa,43,a,100.0,2026-12-12
+597,Suzuki,Aston Villa,51,a,,2026-12-12
+606,Rowe,Aston Villa,40,a,,2026-12-12
+607,Lynch,Aston Villa,45,u,0.0,2026-12-12
+611,Wan-Bissaka,Aston Villa,45,a,100.0,2026-12-12
+618,Goretzka,Aston Villa,59,a,100.0,2026-12-12
+630,Harwood-Bellis,Aston Villa,45,a,,2026-12-12
+631,Mbaye,Aston Villa,60,a,,2026-12-12
+667,Wright,Aston Villa,40,a,,2026-12-12
+672,Cissé,Aston Villa,45,a,,2026-12-12
+57,Petrović,Bournemouth,45,a,,2026-12-12
+58,Forster,Bournemouth,39,a,,2026-12-12
+59,Dennis,Bournemouth,40,u,0.0,2026-12-12
+60,Hill,Bournemouth,58,a,,2026-12-12
+61,Truffert,Bournemouth,54,a,,2026-12-12
+62,Diakité,Bournemouth,49,a,,2026-12-12
+63,Milosavljević,Bournemouth,49,a,100.0,2026-12-12
+64,Smith,Bournemouth,45,a,,2026-12-12
+65,J.Araujo,Bournemouth,44,i,0.0,2026-12-12
+66,Soler,Bournemouth,40,a,100.0,2026-12-12
+67,Rayan,Bournemouth,63,a,,2026-12-12
+68,Tavernier,Bournemouth,70,a,,2026-12-12
+69,Scott,Bournemouth,59,a,100.0,2026-12-12
+70,Kluivert,Bournemouth,59,a,100.0,2026-12-12
+71,Cook,Bournemouth,48,a,,2026-12-12
+72,Gannon-Doak,Bournemouth,47,a,100.0,2026-12-12
+73,Adams,Bournemouth,50,a,100.0,2026-12-12
+74,Brooks,Bournemouth,49,a,100.0,2026-12-12
+75,Christie,Bournemouth,50,a,100.0,2026-12-12
+76,Tóth.A,Bournemouth,48,i,0.0,2026-12-12
+77,Adli,Bournemouth,48,a,100.0,2026-12-12
+78,Kroupi.Jr,Bournemouth,73,a,100.0,2026-12-12
+79,Evanilson,Bournemouth,68,a,,2026-12-12
+80,Enes Ünal,Bournemouth,55,u,0.0,2026-12-12
+81,Rodríguez,Bournemouth,60,a,100.0,2026-12-12
+566,Silva,Bournemouth,52,a,,2026-12-12
+573,Sanchez,Bournemouth,43,i,0.0,2026-12-12
+608,Jebbison,Bournemouth,49,a,,2026-12-12
+615,Di Gregorio,Bournemouth,45,a,,2026-12-12
+82,Kelleher,Brentford,50,a,,2026-12-12
+83,Valdimarsson,Brentford,44,a,,2026-12-12
+84,Collins,Brentford,54,i,0.0,2026-12-12
+85,Van den Berg,Brentford,49,a,100.0,2026-12-12
+86,Lewis-Potter,Brentford,56,a,,2026-12-12
+87,Ajer,Brentford,46,a,,2026-12-12
+88,Kayode,Brentford,45,a,,2026-12-12
+89,Henry,Brentford,43,i,0.0,2026-12-12
+90,Hickey,Brentford,44,i,0.0,2026-12-12
+92,Ji-soo,Brentford,44,a,,2026-12-12
+93,Schuster,Brentford,43,i,0.0,2026-12-12
+94,Schade,Brentford,59,a,100.0,2026-12-12
+95,O.Dango,Brentford,62,a,,2026-12-12
+96,Damsgaard,Brentford,52,a,100.0,2026-12-12
+97,Jensen,Brentford,54,a,100.0,2026-12-12
+98,Janelt,Brentford,50,a,100.0,2026-12-12
+99,Milambo,Brentford,50,i,0.0,2026-12-12
+100,Carvalho,Brentford,50,a,100.0,2026-12-12
+102,Yarmoliuk,Brentford,46,a,100.0,2026-12-12
+103,Dasilva,Brentford,48,a,100.0,2026-12-12
+105,Anthony,Brentford,59,a,,2026-12-12
+106,Thiago,Brentford,77,a,100.0,2026-12-12
+107,Furo,Brentford,44,d,25.0,2026-12-12
+108,Wilson,Brentford,53,i,0.0,2026-12-12
+565,M.Sangaré,Brentford,52,a,,2026-12-12
+620,Diouf,Brentford,44,a,,2026-12-12
+657,Nunes,Brentford,45,a,,2026-12-12
+660,Fredrick,Brentford,40,a,,2026-12-12
+661,Balcombe,Brentford,40,a,,2026-12-12
+109,Verbruggen,Brighton,49,a,,2026-12-12
+111,Steele,Brighton,38,a,,2026-12-12
+113,F.Kadıoğlu,Brighton,43,a,100.0,2026-12-12
+114,Boscagli,Brighton,45,a,100.0,2026-12-12
+115,De Cuyper,Brighton,57,a,,2026-12-12
+116,Dunk,Brighton,45,i,0.0,2026-12-12
+117,Coppola,Brighton,45,a,,2026-12-12
+118,Igor,Brighton,45,u,0.0,2026-12-12
+119,Costinha,Brighton,45,a,100.0,2026-12-12
+120,Svoboda,Brighton,50,a,,2026-12-12
+121,Mitoma,Brighton,59,i,0.0,2026-12-12
+122,Minteh,Brighton,58,a,100.0,2026-12-12
+123,Hinshelwood,Brighton,58,a,100.0,2026-12-12
+124,Groß,Brighton,63,a,,2026-12-12
+125,Georginio,Brighton,52,a,100.0,2026-12-12
+126,O'Riley,Brighton,54,d,75.0,2026-12-12
+127,Gomez,Brighton,51,a,,2026-12-12
+128,Buonanotte,Brighton,50,u,0.0,2026-12-12
+129,Ayari,Brighton,54,a,100.0,2026-12-12
+130,Wieffer,Brighton,48,a,100.0,2026-12-12
+132,Howell,Brighton,45,u,0.0,2026-12-12
+133,Watson,Brighton,50,u,0.0,2026-12-12
+134,Oriola,Brighton,43,a,,2026-12-12
+135,Yohanna,Brighton,47,i,0.0,2026-12-12
+137,Tzimas,Brighton,54,d,50.0,2026-12-12
+138,Kostoulas,Brighton,54,a,,2026-12-12
+139,Ferguson,Brighton,49,i,0.0,2026-12-12
+328,Struijk,Brighton,49,a,100.0,2026-12-12
+504,Vuskovic,Brighton,55,a,100.0,2026-12-12
+594,David,Brighton,59,a,,2026-12-12
+600,Osman,Brighton,49,a,,2026-12-12
+605,Yalcouyé,Brighton,43,i,0.0,2026-12-12
+614,Hadjam,Brighton,45,a,100.0,2026-12-12
+624,Cozier-Duberry,Brighton,50,u,0.0,2026-12-12
+639,Andrés,Brighton,55,s,0.0,2026-12-12
+652,Azeez,Brighton,55,a,100.0,2026-12-12
+658,Ibrahim,Brighton,45,a,,2026-12-12
+28,Martinez,Chelsea,49,a,100.0,2026-12-12
+40,Rogers,Chelsea,80,a,,2026-12-12
+101,Henderson,Chelsea,49,a,100.0,2026-12-12
+136,Welbeck,Chelsea,57,a,100.0,2026-12-12
+140,Sánchez,Chelsea,49,u,0.0,2026-12-12
+141,Jörgensen,Chelsea,50,u,0.0,2026-12-12
+142,James,Chelsea,52,i,0.0,2026-12-12
+143,Chalobah,Chelsea,55,u,0.0,2026-12-12
+144,Gusto,Chelsea,47,a,100.0,2026-12-12
+145,Fofana,Chelsea,50,a,100.0,2026-12-12
+146,B.Badiashile,Chelsea,45,u,0.0,2026-12-12
+148,Hato,Chelsea,44,i,0.0,2026-12-12
+149,Colwill,Chelsea,48,a,,2026-12-12
+150,M.Sarr,Chelsea,45,u,0.0,2026-12-12
+151,Acheampong,Chelsea,45,a,100.0,2026-12-12
+152,Palestra,Chelsea,52,a,100.0,2026-12-12
+154,Palmer,Chelsea,95,a,100.0,2026-12-12
+156,Neto,Chelsea,65,a,,2026-12-12
+157,Estêvão,Chelsea,63,a,,2026-12-12
+158,Gittens,Chelsea,58,a,100.0,2026-12-12
+159,Caicedo,Chelsea,53,a,100.0,2026-12-12
+161,Lavia,Chelsea,50,a,,2026-12-12
+163,D.Essugo,Chelsea,45,u,0.0,2026-12-12
+164,Quenda,Chelsea,52,a,100.0,2026-12-12
+165,João Pedro,Chelsea,75,i,0.0,2026-12-12
+168,Marc Guiu,Chelsea,50,u,0.0,2026-12-12
+169,Mheuka,Chelsea,45,a,,2026-12-12
+170,Emegha,Chelsea,49,a,100.0,2026-12-12
+200,Lacroix,Chelsea,58,a,100.0,2026-12-12
+560,Penders,Chelsea,44,a,,2026-12-12
+561,Anselmino,Chelsea,45,i,0.0,2026-12-12
+568,Barco,Chelsea,53,a,,2026-12-12
+583,Chavarria,Chelsea,49,a,100.0,2026-12-12
+662,Nicoll-Jazuli,Chelsea,45,a,,2026-12-12
+669,Sharman-Lowe,Chelsea,39,a,,2026-12-12
+670,Subuloye,Chelsea,40,a,,2026-12-12
+91,Pinnock,Coventry City,45,a,,2026-12-12
+104,Onyeka,Coventry City,48,a,100.0,2026-12-12
+110,Rushworth,Coventry City,45,a,,2026-12-12
+171,Dovin,Coventry City,40,u,0.0,2026-12-12
+172,Wilson,Coventry City,44,a,,2026-12-12
+173,Thomas,Coventry City,40,a,100.0,2026-12-12
+174,Kitching,Coventry City,40,u,0.0,2026-12-12
+175,van Ewijk,Coventry City,39,a,100.0,2026-12-12
+176,Dasilva,Coventry City,40,a,,2026-12-12
+177,Kesler-Hayden,Coventry City,39,a,100.0,2026-12-12
+178,Bidwell,Coventry City,40,a,,2026-12-12
+179,Latibeaudiere,Coventry City,39,a,,2026-12-12
+180,Woolfenden,Coventry City,39,i,0.0,2026-12-12
+181,Brau,Coventry City,40,u,0.0,2026-12-12
+182,Amenda,Coventry City,38,d,75.0,2026-12-12
+183,Rudoni,Coventry City,51,a,100.0,2026-12-12
+184,Grimes,Coventry City,47,a,,2026-12-12
+185,Sakamoto,Coventry City,48,a,,2026-12-12
+186,Mason-Clark,Coventry City,52,a,100.0,2026-12-12
+187,Eccles,Coventry City,47,i,0.0,2026-12-12
+188,Torp,Coventry City,52,a,,2026-12-12
+189,Shepherd,Coventry City,43,a,,2026-12-12
+190,Tchaouna,Coventry City,52,a,,2026-12-12
+191,Borges Rodrigues,Coventry City,45,u,0.0,2026-12-12
+192,Andrews,Coventry City,45,u,0.0,2026-12-12
+193,Wright,Coventry City,53,i,0.0,2026-12-12
+194,Thomas-Asante,Coventry City,50,a,,2026-12-12
+195,Simms,Coventry City,47,a,,2026-12-12
+196,Markelo,Coventry City,50,u,0.0,2026-12-12
+197,Bassette,Coventry City,45,u,0.0,2026-12-12
+492,Awoniyi,Coventry City,54,i,0.0,2026-12-12
+575,Yirenkyi,Coventry City,47,d,75.0,2026-12-12
+584,Hamer,Coventry City,52,a,,2026-12-12
+599,Cherif,Coventry City,50,a,,2026-12-12
+623,Bentley,Coventry City,39,a,,2026-12-12
+655,Gboho,Coventry City,55,a,,2026-12-12
+656,Mfuni,Coventry City,40,a,,2026-12-12
+42,Guessand,Crystal Palace,53,a,100.0,2026-12-12
+153,Disasi,Crystal Palace,44,a,100.0,2026-12-12
+198,Henderson,Crystal Palace,49,a,100.0,2026-12-12
+199,Benitez,Crystal Palace,44,a,,2026-12-12
+202,Richards,Crystal Palace,48,a,,2026-12-12
+203,Canvot,Crystal Palace,47,a,,2026-12-12
+204,Mitchell,Crystal Palace,43,d,75.0,2026-12-12
+205,Sosa,Crystal Palace,45,u,0.0,2026-12-12
+206,Chadi Riad,Crystal Palace,43,i,0.0,2026-12-12
+207,Mingueza,Crystal Palace,42,a,100.0,2026-12-12
+208,Sarr,Crystal Palace,62,i,0.0,2026-12-12
+210,Wharton,Crystal Palace,53,a,100.0,2026-12-12
+211,Yeremy,Crystal Palace,55,a,100.0,2026-12-12
+212,Hughes,Crystal Palace,42,a,,2026-12-12
+213,Lerma,Crystal Palace,48,a,,2026-12-12
+214,Kamada,Crystal Palace,50,a,,2026-12-12
+215,Devenny,Crystal Palace,50,u,0.0,2026-12-12
+216,Esse,Crystal Palace,50,u,0.0,2026-12-12
+217,M.França,Crystal Palace,49,u,0.0,2026-12-12
+218,Doucouré,Crystal Palace,47,a,,2026-12-12
+219,J.Rak-Sakyi,Crystal Palace,49,u,0.0,2026-12-12
+220,Cardines,Crystal Palace,45,u,0.0,2026-12-12
+221,Drakes-Thomas,Crystal Palace,43,a,,2026-12-12
+222,Strand Larsen,Crystal Palace,59,a,100.0,2026-12-12
+223,Mateta,Crystal Palace,63,a,100.0,2026-12-12
+224,Nketiah,Crystal Palace,53,a,100.0,2026-12-12
+225,Uche,Crystal Palace,50,u,0.0,2026-12-12
+241,McNeil,Crystal Palace,52,a,,2026-12-12
+555,Matthews,Crystal Palace,40,a,,2026-12-12
+577,Tomiyasu,Crystal Palace,43,a,100.0,2026-12-12
+588,Khalaili,Crystal Palace,50,a,100.0,2026-12-12
+595,Gozo,Crystal Palace,48,a,,2026-12-12
+633,Ahanor,Crystal Palace,45,a,,2026-12-12
+643,Chilwell,Crystal Palace,43,d,75.0,2026-12-12
+644,Timber,Crystal Palace,49,a,100.0,2026-12-12
+647,Osorio,Crystal Palace,54,a,,2026-12-12
+21,Nørgaard,Everton,48,i,0.0,2026-12-12
+209,Johnson,Everton,57,a,,2026-12-12
+226,Pickford,Everton,55,a,,2026-12-12
+227,Travers,Everton,50,a,,2026-12-12
+228,King,Everton,44,a,,2026-12-12
+229,Tarkowski,Everton,61,a,100.0,2026-12-12
+230,Branthwaite,Everton,55,a,100.0,2026-12-12
+231,Keane,Everton,46,a,,2026-12-12
+232,O'Brien,Everton,48,a,,2026-12-12
+233,Mykolenko,Everton,45,a,100.0,2026-12-12
+234,Patterson,Everton,45,u,0.0,2026-12-12
+235,Aznou,Everton,40,u,0.0,2026-12-12
+236,Dewsbury-Hall,Everton,67,a,,2026-12-12
+238,Grealish,Everton,65,a,100.0,2026-12-12
+239,Garner,Everton,60,a,100.0,2026-12-12
+242,George,Everton,55,a,,2026-12-12
+243,Alcaraz,Everton,47,a,,2026-12-12
+244,Armstrong,Everton,50,a,100.0,2026-12-12
+245,Dibling,Everton,53,a,,2026-12-12
+246,Röhl,Everton,49,a,100.0,2026-12-12
+247,Hackney,Everton,52,a,100.0,2026-12-12
+248,Beto,Everton,54,u,0.0,2026-12-12
+249,Barry,Everton,57,a,,2026-12-12
+649,Maitland-Niles,Everton,44,a,,2026-12-12
+654,Graham,Everton,44,a,,2026-12-12
+676,G. Pickford,Everton,40,a,,2026-12-12
+250,Leno,Fulham,45,a,,2026-12-12
+251,Lecomte,Fulham,40,i,0.0,2026-12-12
+252,McNally,Fulham,40,u,0.0,2026-12-12
+253,Andersen,Fulham,50,a,100.0,2026-12-12
+254,Robinson,Fulham,43,a,100.0,2026-12-12
+255,J.Cuenca,Fulham,44,a,,2026-12-12
+256,Tete,Fulham,44,a,100.0,2026-12-12
+257,Bassey,Fulham,45,s,0.0,2026-12-12
+258,Castagne,Fulham,45,a,,2026-12-12
+261,Iwobi,Fulham,54,a,,2026-12-12
+262,Smith Rowe,Fulham,52,i,0.0,2026-12-12
+263,Kevin,Fulham,51,a,,2026-12-12
+264,Bobb,Fulham,55,i,0.0,2026-12-12
+265,Berge,Fulham,48,a,,2026-12-12
+266,Cairney,Fulham,49,a,100.0,2026-12-12
+268,King,Fulham,52,i,0.0,2026-12-12
+269,Sessegnon,Fulham,43,i,0.0,2026-12-12
+270,Reed,Fulham,43,a,,2026-12-12
+271,Muniz,Fulham,53,a,,2026-12-12
+272,Kusi-Asare,Fulham,42,a,,2026-12-12
+569,Gonzalo,Fulham,56,a,,2026-12-12
+570,Palacios,Fulham,52,a,,2026-12-12
+580,Charles,Fulham,49,a,,2026-12-12
+610,De Fougerolles,Fulham,40,u,0.0,2026-12-12
+626,Zepa,Fulham,44,a,,2026-12-12
+635,Larsson,Fulham,50,i,0.0,2026-12-12
+636,Ángel,Fulham,50,a,,2026-12-12
+650,Affengruber,Fulham,44,a,100.0,2026-12-12
+674,Kaiser,Fulham,40,a,,2026-12-12
+240,Iroegbunam,Hull City,50,i,0.0,2026-12-12
+273,Phillips,Hull City,39,a,,2026-12-12
+274,Butland,Hull City,44,a,100.0,2026-12-12
+275,Cartwright,Hull City,40,u,0.0,2026-12-12
+276,Lo-Tutala,Hull City,40,u,0.0,2026-12-12
+277,Egan,Hull City,39,a,,2026-12-12
+278,Hughes,Hull City,39,a,100.0,2026-12-12
+279,Ajayi,Hull City,42,a,100.0,2026-12-12
+280,Coyle,Hull City,40,a,100.0,2026-12-12
+281,Drameh,Hull City,40,u,0.0,2026-12-12
+282,Giles,Hull City,40,a,100.0,2026-12-12
+283,Jacob,Hull City,40,u,0.0,2026-12-12
+284,McCarthy,Hull City,40,a,,2026-12-12
+285,McNair,Hull City,39,a,100.0,2026-12-12
+286,Belloumi,Hull City,51,a,100.0,2026-12-12
+287,Millar,Hull City,50,u,0.0,2026-12-12
+288,Dowell,Hull City,43,a,,2026-12-12
+289,Crooks,Hull City,43,a,100.0,2026-12-12
+290,Slater,Hull City,45,a,,2026-12-12
+291,Matazo,Hull City,45,i,0.0,2026-12-12
+292,Ömür,Hull City,48,a,,2026-12-12
+293,Kamara,Hull City,50,u,0.0,2026-12-12
+294,Zambrano,Hull City,44,a,100.0,2026-12-12
+295,McBurnie,Hull City,56,a,100.0,2026-12-12
+296,Akintola,Hull City,50,u,0.0,2026-12-12
+297,Gyabi,Hull City,44,d,75.0,2026-12-12
+298,Destan,Hull City,45,u,0.0,2026-12-12
+299,Burstow,Hull City,45,u,0.0,2026-12-12
+340,Gelhardt,Hull City,50,d,50.0,2026-12-12
+556,Targett,Hull City,38,i,0.0,2026-12-12
+563,Morita,Hull City,49,i,0.0,2026-12-12
+572,Tzolakis,Hull City,47,a,,2026-12-12
+574,Hjertø-Dahl,Hull City,47,a,,2026-12-12
+576,Stroud,Hull City,49,i,0.0,2026-12-12
+585,Herrington,Hull City,39,a,,2026-12-12
+586,Mendy,Hull City,41,a,100.0,2026-12-12
+589,Gourna-Douath,Hull City,49,a,100.0,2026-12-12
+617,Cho,Hull City,50,a,100.0,2026-12-12
+632,Ansah,Hull City,49,a,100.0,2026-12-12
+637,Vaz,Hull City,50,a,100.0,2026-12-12
+638,Norton-Cuffy,Hull City,39,a,100.0,2026-12-12
+642,Thomas,Hull City,55,a,,2026-12-12
+645,Mouzakitis,Hull City,50,a,,2026-12-12
+259,Diop,Ipswich Town,38,a,,2026-12-12
+267,Lukić,Ipswich Town,49,a,100.0,2026-12-12
+300,Walton,Ipswich Town,44,a,,2026-12-12
+301,Palmer,Ipswich Town,39,a,,2026-12-12
+302,Button,Ipswich Town,39,a,,2026-12-12
+303,Kipré,Ipswich Town,38,a,,2026-12-12
+304,O'Shea,Ipswich Town,39,a,,2026-12-12
+305,Davis,Ipswich Town,40,a,100.0,2026-12-12
+306,Greaves,Ipswich Town,38,a,,2026-12-12
+307,Johnson,Ipswich Town,40,u,0.0,2026-12-12
+308,Furlong,Ipswich Town,39,i,0.0,2026-12-12
+309,Núñez,Ipswich Town,47,a,,2026-12-12
+310,Matusiwa,Ipswich Town,49,a,100.0,2026-12-12
+311,Burns,Ipswich Town,50,u,0.0,2026-12-12
+312,Taylor,Ipswich Town,44,a,100.0,2026-12-12
+313,Clarke,Ipswich Town,52,a,,2026-12-12
+314,Ogbene,Ipswich Town,49,u,0.0,2026-12-12
+315,Fatawu,Ipswich Town,54,a,100.0,2026-12-12
+316,Emersonn,Ipswich Town,53,a,100.0,2026-12-12
+317,Hirst,Ipswich Town,50,u,0.0,2026-12-12
+318,Philogene,Ipswich Town,54,a,100.0,2026-12-12
+319,Szmodics,Ipswich Town,50,u,0.0,2026-12-12
+320,Akpom,Ipswich Town,49,a,,2026-12-12
+321,Walle Egeli,Ipswich Town,43,a,,2026-12-12
+322,Al-Hamadi,Ipswich Town,50,u,0.0,2026-12-12
+323,McAteer,Ipswich Town,43,a,,2026-12-12
+324,Mehmeti,Ipswich Town,47,a,,2026-12-12
+554,Van Oevelen,Ipswich Town,45,u,0.0,2026-12-12
+562,Maeda,Ipswich Town,51,a,,2026-12-12
+564,Scherpen,Ipswich Town,44,a,,2026-12-12
+571,Florentino,Ipswich Town,48,a,100.0,2026-12-12
+591,Enciso,Ipswich Town,55,a,100.0,2026-12-12
+592,Ouattara,Ipswich Town,40,a,,2026-12-12
+602,Humphreys,Ipswich Town,45,u,0.0,2026-12-12
+619,Palacios,Ipswich Town,50,i,0.0,2026-12-12
+640,Flemming,Ipswich Town,55,a,,2026-12-12
+260,Wilson,Leeds,61,a,100.0,2026-12-12
+326,Perri,Leeds,45,u,0.0,2026-12-12
+327,Bijol,Leeds,49,a,,2026-12-12
+329,Rodon,Leeds,42,a,100.0,2026-12-12
+330,Bogle,Leeds,49,a,100.0,2026-12-12
+331,Gudmundsson,Leeds,45,a,100.0,2026-12-12
+332,Justin,Leeds,46,a,,2026-12-12
+333,Bornauw,Leeds,45,u,0.0,2026-12-12
+334,Muharemović,Leeds,53,a,,2026-12-12
+335,Stach,Leeds,59,d,75.0,2026-12-12
+336,Okafor,Leeds,58,i,0.0,2026-12-12
+337,Aaronson,Leeds,51,i,0.0,2026-12-12
+338,Ampadu,Leeds,53,a,,2026-12-12
+339,Longstaff,Leeds,48,a,,2026-12-12
+341,Gnonto,Leeds,50,u,0.0,2026-12-12
+342,Harrison,Leeds,50,u,0.0,2026-12-12
+343,James,Leeds,49,d,50.0,2026-12-12
+344,Gruev,Leeds,50,a,100.0,2026-12-12
+345,Tanaka,Leeds,49,a,,2026-12-12
+346,Calvert-Lewin,Leeds,63,a,100.0,2026-12-12
+347,Nmecha,Leeds,52,d,75.0,2026-12-12
+348,Piroe,Leeds,50,u,0.0,2026-12-12
+349,Mateo Joseph,Leeds,44,i,0.0,2026-12-12
+385,Trafford,Leeds,52,a,,2026-12-12
+598,Elvedi,Leeds,45,a,100.0,2026-12-12
+603,Lienou,Leeds,40,a,,2026-12-12
+604,Cresswell,Leeds,44,a,,2026-12-12
+625,Cairns,Leeds,40,a,,2026-12-12
+629,Zetterer,Leeds,40,a,,2026-12-12
+641,Bard,Leeds,45,a,,2026-12-12
+648,Bahoya,Leeds,48,a,100.0,2026-12-12
+350,A.Becker,Liverpool,55,a,,2026-12-12
+351,Mamardashvili,Liverpool,48,a,,2026-12-12
+352,Woodman,Liverpool,39,a,,2026-12-12
+353,Pecsi,Liverpool,40,u,0.0,2026-12-12
+354,Jaros,Liverpool,40,i,0.0,2026-12-12
+355,Davies,Liverpool,40,a,,2026-12-12
+356,Virgil,Liverpool,65,d,50.0,2026-12-12
+357,Frimpong,Liverpool,51,a,100.0,2026-12-12
+358,Kerkez,Liverpool,52,a,,2026-12-12
+359,Gomez,Liverpool,49,a,100.0,2026-12-12
+360,Bradley,Liverpool,49,i,0.0,2026-12-12
+361,Lucky,Liverpool,39,a,,2026-12-12
+362,Jacquet,Liverpool,52,a,100.0,2026-12-12
+363,Leoni,Liverpool,39,i,0.0,2026-12-12
+364,Tsimikas,Liverpool,48,a,,2026-12-12
+365,Ramsay,Liverpool,40,u,0.0,2026-12-12
+366,Wirtz,Liverpool,80,a,100.0,2026-12-12
+367,Gakpo,Liverpool,70,a,100.0,2026-12-12
+368,Szoboszlai,Liverpool,69,a,100.0,2026-12-12
+369,Ngumoha,Liverpool,57,a,,2026-12-12
+370,Chiesa,Liverpool,53,a,100.0,2026-12-12
+371,Gravenberch,Liverpool,58,i,0.0,2026-12-12
+372,Mac Allister,Liverpool,54,s,0.0,2026-12-12
+373,C.Jones,Liverpool,55,u,0.0,2026-12-12
+374,Endo,Liverpool,48,a,100.0,2026-12-12
+375,Nyoni,Liverpool,48,a,,2026-12-12
+376,Bajcetic,Liverpool,50,u,0.0,2026-12-12
+377,Munoz,Liverpool,64,a,100.0,2026-12-12
+378,McConnell,Liverpool,43,a,,2026-12-12
+379,Isak,Liverpool,94,a,100.0,2026-12-12
+380,Ekitiké,Liverpool,74,i,0.0,2026-12-12
+381,Koumas,Liverpool,49,a,,2026-12-12
+382,Danns,Liverpool,45,a,100.0,2026-12-12
+383,Elliott,Liverpool,54,u,0.0,2026-12-12
+579,Araujo,Liverpool,55,a,,2026-12-12
+627,Barcola,Liverpool,80,s,0.0,2026-12-12
+678,Chambers,Liverpool,40,a,,2026-12-12
+155,Enzo,Man City,68,a,,2026-12-12
+237,Ndiaye,Man City,56,a,,2026-12-12
+384,Donnarumma,Man City,54,a,,2026-12-12
+386,Bettinelli,Man City,44,a,,2026-12-12
+387,O'Reilly,Man City,62,a,100.0,2026-12-12
+388,Guéhi,Man City,59,a,100.0,2026-12-12
+389,Matheus N.,Man City,59,a,100.0,2026-12-12
+390,Rúben,Man City,55,a,,2026-12-12
+391,Gvardiol,Man City,55,a,100.0,2026-12-12
+392,Aït-Nouri,Man City,51,a,,2026-12-12
+393,Khusanov,Man City,53,a,100.0,2026-12-12
+394,Alleyne,Man City,50,u,0.0,2026-12-12
+395,Lewis,Man City,43,a,,2026-12-12
+396,Vitor Reis,Man City,44,a,,2026-12-12
+397,Semenyo,Man City,81,a,100.0,2026-12-12
+398,Foden,Man City,68,a,100.0,2026-12-12
+399,Cherki,Man City,75,a,,2026-12-12
+400,Doku,Man City,74,a,100.0,2026-12-12
+402,Rodrigo,Man City,65,u,0.0,2026-12-12
+404,Reijnders,Man City,60,u,0.0,2026-12-12
+406,Kovačić,Man City,53,d,75.0,2026-12-12
+407,Echeverri,Man City,49,u,0.0,2026-12-12
+408,Phillips,Man City,50,u,0.0,2026-12-12
+409,Mukasa,Man City,45,u,0.0,2026-12-12
+410,Monga,Man City,49,u,0.0,2026-12-12
+411,Haaland,Man City,158,a,100.0,2026-12-12
+481,Anderson,Man City,62,a,100.0,2026-12-12
+587,Rulli,Man City,49,a,,2026-12-12
+616,Bouaddi,Man City,55,a,,2026-12-12
+621,McAidoo,Man City,43,a,,2026-12-12
+622,Braithwaite,Man City,39,a,,2026-12-12
+628,Allan,Man City,60,a,,2026-12-12
+653,Samba,Man City,44,a,,2026-12-12
+43,Tielemans,Man Utd,56,a,100.0,2026-12-12
+131,Baleba,Man Utd,49,i,0.0,2026-12-12
+162,Andrey Santos,Man Utd,46,a,,2026-12-12
+325,Darlow,Man Utd,44,a,100.0,2026-12-12
+412,Lammens,Man Utd,47,a,,2026-12-12
+413,Bayindir,Man Utd,45,u,0.0,2026-12-12
+414,Heaton,Man Utd,40,a,100.0,2026-12-12
+415,Dorgu,Man Utd,57,a,100.0,2026-12-12
+416,De Ligt,Man Utd,49,a,100.0,2026-12-12
+417,Dalot,Man Utd,47,a,,2026-12-12
+418,Maguire,Man Utd,45,a,100.0,2026-12-12
+419,Martinez,Man Utd,48,d,25.0,2026-12-12
+420,Yoro,Man Utd,48,i,0.0,2026-12-12
+421,Heaven,Man Utd,42,a,100.0,2026-12-12
+422,Mazraoui,Man Utd,43,a,100.0,2026-12-12
+423,Shaw,Man Utd,42,a,100.0,2026-12-12
+424,Amass,Man Utd,39,a,,2026-12-12
+425,Fredricson,Man Utd,40,u,0.0,2026-12-12
+426,B.Fernandes,Man Utd,116,a,100.0,2026-12-12
+427,Mbeumo,Man Utd,76,a,,2026-12-12
+428,Cunha,Man Utd,78,a,,2026-12-12
+429,Rashford,Man Utd,68,d,75.0,2026-12-12
+430,Mount,Man Utd,54,a,100.0,2026-12-12
+431,Amad,Man Utd,57,a,100.0,2026-12-12
+432,Mainoo,Man Utd,55,d,75.0,2026-12-12
+433,Ugarte,Man Utd,50,i,0.0,2026-12-12
+434,J.Fletcher,Man Utd,48,a,,2026-12-12
+435,Lacey,Man Utd,49,a,,2026-12-12
+436,Collyer,Man Utd,50,u,0.0,2026-12-12
+437,Bendito Mantato,Man Utd,43,a,,2026-12-12
+438,Fletcher,Man Utd,43,a,,2026-12-12
+439,Šeško,Man Utd,68,i,0.0,2026-12-12
+440,Zirkzee,Man Utd,53,a,,2026-12-12
+441,Obi,Man Utd,45,u,0.0,2026-12-12
+405,N.Gonzalez,Newcastle,55,a,100.0,2026-12-12
+442,Pope,Newcastle,48,a,,2026-12-12
+443,Gillespie,Newcastle,44,a,,2026-12-12
+444,Jaouen,Newcastle,44,i,0.0,2026-12-12
+445,Thiaw,Newcastle,49,a,,2026-12-12
+446,Schär,Newcastle,48,a,100.0,2026-12-12
+447,Botman,Newcastle,50,a,,2026-12-12
+448,Burn,Newcastle,48,a,100.0,2026-12-12
+449,Hall,Newcastle,52,a,100.0,2026-12-12
+450,Livramento,Newcastle,48,i,0.0,2026-12-12
+451,A.Murphy,Newcastle,40,u,0.0,2026-12-12
+453,Barnes,Newcastle,64,a,,2026-12-12
+454,Elanga,Newcastle,60,a,100.0,2026-12-12
+456,J.Ramsey,Newcastle,48,a,100.0,2026-12-12
+457,J.Murphy,Newcastle,59,a,,2026-12-12
+458,Joelinton,Newcastle,54,a,100.0,2026-12-12
+459,L.Miley,Newcastle,55,a,100.0,2026-12-12
+460,Willock,Newcastle,50,a,,2026-12-12
+461,Touré,Newcastle,56,a,100.0,2026-12-12
+462,Steur,Newcastle,47,d,75.0,2026-12-12
+463,Woltemade,Newcastle,59,u,0.0,2026-12-12
+464,Wissa,Newcastle,58,a,,2026-12-12
+465,Osula,Newcastle,58,a,100.0,2026-12-12
+466,Neave,Newcastle,45,u,0.0,2026-12-12
+559,Bamba,Newcastle,47,a,,2026-12-12
+567,Horníček,Newcastle,50,a,,2026-12-12
+593,Dedić,Newcastle,43,s,0.0,2026-12-12
+609,Shahar,Newcastle,40,u,0.0,2026-12-12
+634,Fernandez-Pardo,Newcastle,58,a,100.0,2026-12-12
+659,Miley,Newcastle,45,a,,2026-12-12
+663,Pivas,Newcastle,40,a,,2026-12-12
+664,Salia,Newcastle,45,a,,2026-12-12
+665,Mills,Newcastle,45,a,,2026-12-12
+666,Thompson,Newcastle,45,a,,2026-12-12
+167,Delap,Nott'm Forest,53,a,100.0,2026-12-12
+201,Muñoz,Nott'm Forest,52,a,,2026-12-12
+467,Sels,Nott'm Forest,49,a,,2026-12-12
+468,John,Nott'm Forest,44,a,,2026-12-12
+469,N.Williams,Nott'm Forest,48,a,100.0,2026-12-12
+470,Morato,Nott'm Forest,50,u,0.0,2026-12-12
+471,Milenković,Nott'm Forest,54,a,100.0,2026-12-12
+472,Murillo,Nott'm Forest,55,a,100.0,2026-12-12
+473,Aina,Nott'm Forest,41,a,,2026-12-12
+474,Jair Cunha,Nott'm Forest,44,a,100.0,2026-12-12
+475,Savona,Nott'm Forest,45,i,0.0,2026-12-12
+476,O.Richards,Nott'm Forest,39,a,,2026-12-12
+477,Abbott,Nott'm Forest,40,u,0.0,2026-12-12
+478,Netz,Nott'm Forest,44,a,,2026-12-12
+479,Bindon,Nott'm Forest,40,u,0.0,2026-12-12
+480,Gibbs-White,Nott'm Forest,80,a,100.0,2026-12-12
+482,Hudson-Odoi,Nott'm Forest,57,a,100.0,2026-12-12
+483,Ndoye,Nott'm Forest,54,a,100.0,2026-12-12
+484,Hutchinson,Nott'm Forest,54,u,0.0,2026-12-12
+485,Bakwa,Nott'm Forest,55,u,0.0,2026-12-12
+486,McAtee,Nott'm Forest,55,i,0.0,2026-12-12
+487,Dominguez,Nott'm Forest,47,i,0.0,2026-12-12
+488,I.Sangaré,Nott'm Forest,46,a,100.0,2026-12-12
+489,Yates,Nott'm Forest,43,a,100.0,2026-12-12
+490,Wood,Nott'm Forest,56,a,,2026-12-12
+491,Igor Jesus,Nott'm Forest,56,d,75.0,2026-12-12
+493,Kalimuendo,Nott'm Forest,53,a,,2026-12-12
+558,Schlager,Nott'm Forest,49,a,100.0,2026-12-12
+581,Diomande,Nott'm Forest,53,a,,2026-12-12
+590,Benda,Nott'm Forest,45,a,,2026-12-12
+679,McDonnell,Nott'm Forest,45,a,,2026-12-12
+112,Van Hecke,Spurs,53,a,100.0,2026-12-12
+147,Tosin,Spurs,43,a,100.0,2026-12-12
+401,Marmoush,Spurs,70,a,100.0,2026-12-12
+403,Sávio,Spurs,64,i,0.0,2026-12-12
+455,Tonali,Spurs,52,a,100.0,2026-12-12
+494,Vicario,Spurs,45,u,0.0,2026-12-12
+495,Austin,Spurs,40,a,,2026-12-12
+496,Kinsky,Spurs,45,a,,2026-12-12
+497,Dubravka,Spurs,38,a,,2026-12-12
+498,Senesi,Spurs,56,a,,2026-12-12
+499,Pedro Porro,Spurs,53,a,100.0,2026-12-12
+500,Romero,Spurs,50,u,0.0,2026-12-12
+502,Robertson,Spurs,43,a,100.0,2026-12-12
+503,Van de Ven,Spurs,50,a,100.0,2026-12-12
+505,Spence,Spurs,45,u,0.0,2026-12-12
+506,Udogie,Spurs,44,a,100.0,2026-12-12
+507,Phillips,Spurs,45,u,0.0,2026-12-12
+508,Davies,Spurs,39,a,,2026-12-12
+509,Byfield,Spurs,40,a,,2026-12-12
+510,Rowswell,Spurs,39,a,,2026-12-12
+511,Souza,Spurs,40,u,0.0,2026-12-12
+512,Kudus,Spurs,65,a,100.0,2026-12-12
+513,Xavi,Spurs,59,i,0.0,2026-12-12
+514,Tel,Spurs,56,a,100.0,2026-12-12
+515,Maddison,Spurs,62,a,100.0,2026-12-12
+516,Bentancur,Spurs,54,a,100.0,2026-12-12
+517,Odobert,Spurs,55,i,0.0,2026-12-12
+518,P.M.Sarr,Spurs,49,u,0.0,2026-12-12
+519,Gallagher,Spurs,52,a,,2026-12-12
+520,Bergvall,Spurs,53,a,100.0,2026-12-12
+521,Kulusevski,Spurs,65,a,100.0,2026-12-12
+522,Gray,Spurs,49,a,,2026-12-12
+523,Moore,Spurs,50,u,0.0,2026-12-12
+524,Olusesi,Spurs,43,a,,2026-12-12
+525,Fernandes,Spurs,56,a,,2026-12-12
+526,Solanke,Spurs,58,a,,2026-12-12
+527,Richarlison,Spurs,59,u,0.0,2026-12-12
+528,Scarlett,Spurs,45,u,0.0,2026-12-12
+578,Mudryk,Spurs,52,i,0.0,2026-12-12
+601,Williams-Barnett,Spurs,44,a,,2026-12-12
+671,Gunter,Spurs,40,a,,2026-12-12
+501,Danso,Sunderland,50,a,100.0,2026-12-12
+529,Roefs,Sunderland,48,a,,2026-12-12
+530,Patterson,Sunderland,40,u,0.0,2026-12-12
+531,Ellborg,Sunderland,44,a,,2026-12-12
+532,Ballard,Sunderland,47,i,0.0,2026-12-12
+533,Mukiele,Sunderland,53,a,100.0,2026-12-12
+534,Hume,Sunderland,41,a,,2026-12-12
+535,Alderete,Sunderland,48,d,75.0,2026-12-12
+536,Reinildo,Sunderland,44,d,75.0,2026-12-12
+537,Seelt,Sunderland,45,u,0.0,2026-12-12
+538,Hjelde,Sunderland,40,u,0.0,2026-12-12
+539,O'Nien,Sunderland,39,a,,2026-12-12
+540,Masuaku,Sunderland,40,u,0.0,2026-12-12
+541,Meunier,Sunderland,44,s,0.0,2026-12-12
+542,E.Le Fée,Sunderland,56,i,0.0,2026-12-12
+543,Diarra,Sunderland,53,d,75.0,2026-12-12
+544,Xhaka,Sunderland,52,i,0.0,2026-12-12
+545,Sadiki,Sunderland,48,d,75.0,2026-12-12
+546,Adingra,Sunderland,49,u,0.0,2026-12-12
+547,Mundle,Sunderland,48,i,0.0,2026-12-12
+548,Rigg,Sunderland,47,a,,2026-12-12
+549,Talbi,Sunderland,52,a,,2026-12-12
+550,Jocelin.T,Sunderland,49,a,,2026-12-12
+551,N.Angulo,Sunderland,49,a,,2026-12-12
+552,Brobbey,Sunderland,56,d,75.0,2026-12-12
+553,Isidor,Sunderland,53,a,100.0,2026-12-12
+612,Methalie,Sunderland,45,a,100.0,2026-12-12
+613,Ahoka,Sunderland,44,a,,2026-12-12
+646,Fofana,Sunderland,53,a,,2026-12-12
+651,J.Angulo,Sunderland,44,a,,2026-12-12
+668,Tutierov,Sunderland,46,a,,2026-12-12
+673,Browne,Sunderland,45,a,,2026-12-12
+675,Proctor,Sunderland,45,a,,2026-12-12
+677,Jones,Sunderland,40,a,,2026-12-12

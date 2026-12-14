@@ -1,0 +1,9 @@
+# too big for GitHub (over 100 MB): the notebook downloads it automatically
+transfermarkt/game_lineups.csv.gz
+# local copies and backups, not part of the project
+reference/
+backups/
+# personal notes for the coding assistant
+CLAUDE.md
+.ipynb_checkpoints/
+__pycache__/
